@@ -10,7 +10,7 @@ By the end, you should be able to:
 
 ---
 
-## ⚙️ Required Imports
+## Required Imports
 
 Before running any of the examples, include the following namespaces:
 
