@@ -1,4 +1,4 @@
-# LINQ Comprehensive Practice Worksheet
+# LINQ Practice Worksheet
 
 Welcome! This worksheet is based on **LINQ (Language Integrated Query)** in C#. The focus is on **core LINQ concepts**—filtering, sorting, projecting, and combining conditions—reinforced through **guided practice (Q1–Q5)** and **independent practice (Q6–Q10)**.
 
